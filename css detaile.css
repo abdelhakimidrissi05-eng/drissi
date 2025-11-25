@@ -1,0 +1,24 @@
+body{
+
+        border: none;
+        padding: 10px;
+       }
+
+      p{
+        justify-content: center;
+        line-height: 25px; /*البعد بين الاسطر*/
+        word-spacing:2px;/*البعد بين الكلمات*/
+        font-weight: bold;/*سمك الكلمة*/
+        text-transform: capitalize;/*majuscules*/
+
+
+      }
+      
+
+      p:hover{
+        font-size: large;
+        color: brown;
+        background-color: rgba(238, 9, 246, 0.308);
+        border-radius: 15px;
+        padding: 10px;
+      }

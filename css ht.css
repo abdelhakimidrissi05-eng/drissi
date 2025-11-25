@@ -1,0 +1,14 @@
+body{
+
+        border: none;
+        padding: 10px;
+        
+      }
+      table{
+        margin: 10px auto;
+      }
+      img:hover{
+       
+      transform: scale(1.2);
+      }
+      
